@@ -30,6 +30,8 @@ A autenticação para esta API é realizada através do `accessToken` obtido na 
 | `redirect_type` | Tipo de redirecionamento após a autenticação: `hook` (webhook) ou `redirect` (redirecionamento HTTP).            | string  | Não                     |
 | `url`           | URL para redirecionamento ou webhook após a conclusão do processo. Obrigatória se `redirect_type` for informado. | string  | Não                     |
 | `lang`          | Idioma da interface: `pt` (Português), `en` (Inglês), `es` (Espanhol). Padrão: `pt`.                             | string  | Não                     |
+| `consentimento parental` | Define a opção de uso: enviar Não ou Sim | string | — |
+| `document_CP` | número do CPF do pai ou responsável legal | string | — |
 
 ## Tabela de Campos de Retorno
 
