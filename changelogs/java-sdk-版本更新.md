@@ -2,6 +2,8 @@
 title: Java SDK 版本更新
 author: Leonardo Nemo(test)
 hidden: false
+metadata:
+  description: Tiger OpenAPI Java SDK 版本更新记录
 published_at: '2026-12-02T09:36:45.771Z'
 type: added
 ---
