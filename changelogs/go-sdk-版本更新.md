@@ -2,6 +2,8 @@
 title: Go SDK 版本更新
 author: Leonardo Nemo(test)
 hidden: false
+metadata:
+  description: Tiger OpenAPI Go SDK 版本更新记录
 published_at: '2026-12-02T09:47:09.756Z'
 type: added
 ---
