@@ -1,8 +1,8 @@
 ---
 title: Go SDK Version Update
-author: Leonardo Nemo(test)
+author: Leo
 hidden: false
-published_at: '2026-12-02T10:33:53.962Z'
+published_at: '2026-11-16T10:33:00.000Z'
 type: added
 ---
 ## \[0.5.8] - 2026-12-01
