@@ -1,8 +1,9 @@
 ---
 title: TypeScript SDK 版本更新
 author: Leonardo Nemo(test)
-hidden: true
+hidden: false
 published_at: '2026-12-02T09:40:29.744Z'
+type: added
 ---
 ## 0.5.10 (2026-12-01)
 
