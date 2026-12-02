@@ -1,8 +1,9 @@
 ---
 title: Java SDK 版本更新
 author: Leonardo Nemo(test)
-hidden: true
+hidden: false
 published_at: '2026-12-02T09:36:45.771Z'
+type: added
 ---
 ## 2.7.6 (2026-12-01)
 
