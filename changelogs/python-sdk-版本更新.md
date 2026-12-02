@@ -2,6 +2,8 @@
 title: Python SDK 版本更新
 author: Leonardo Nemo(test)
 hidden: false
+metadata:
+  description: Tiger OpenAPI Python SDK 版本更新记录
 published_at: '2026-12-02T09:49:09.002Z'
 type: added
 ---
