@@ -2,6 +2,8 @@
 title: Welcome to LeoTest
 excerpt: ffv
 hidden: false
+link:
+  new_tab: false
 ---
 <Callout icon="📘" theme="info">
   ### test
@@ -13,7 +15,7 @@ hidden: false
   {/* Edit the props below to customize these components */}
   <Card title="Quick Start" href="#" icon="fa-duotone fa-rocket-launch">Learn how to get started with our product</Card>
 
-  <Card title="API Reference" href="#" icon="fa-duotone fa-code-simple">Explore endpoints and build your integration</Card>
+  <Card title="API Reference" href="#" icon="fa-duotone fa-code-simple">Explore endpoints and build your integration</Card>v
 
   <Card title="Build with AI" href="#" icon="fa-duotone fa-sparkles">Use LLM features to automate your workflow</Card>
 </Cards>
@@ -51,5 +53,3 @@ hidden: false
 
   <Card kind="tile" title="Sync" href="#" icon="fa-duotone fa-code-compare">Connect to a storage provider</Card>
 </Cards>
-
-<br />
