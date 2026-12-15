@@ -25,3 +25,11 @@ navigation:
   - kind: custom_pages
     slug: test
     name: Test
+  - kind: group
+    name: фгеп
+    icon: far fa-car-burst
+    children:
+      - kind: custom_pages
+        slug: test-2
+        name: test 2
+        icon: far fa-almost-equal-to
