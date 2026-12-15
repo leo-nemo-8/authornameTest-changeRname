@@ -1,4 +1,5 @@
 navigation:
+  - kind: version
   - kind: home
     name: Home
     icon: far fa-house
