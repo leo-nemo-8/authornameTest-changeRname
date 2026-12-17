@@ -14,6 +14,7 @@ navigation:
   - kind: reference
     directory: reference
     name: API Reference
+    hidden: true
     icon: far fa-code-simple
   - kind: changelog
     name: Changelog
