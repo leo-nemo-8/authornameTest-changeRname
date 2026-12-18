@@ -15,7 +15,7 @@ type: added
 
 ### New
 
-- US option quotes and option-chain legs expose cumulative volume/amount and extended-session quotes for GTH/CURB.
+- US option quotes and option-chain legs expose cumulative volume/amount and extended-session quotes for GTH/CURB. [test React](/docs/test-react)
 - Protobuf option callbacks read GTH/CURB prices and session volume/amount from existing fields with PreMarket/AfterHours tags; cumulative totals remain independent. The unpublished nested push object is removed. HTTP snapshots and option-chain objects remain available.
 - Option minute-bar requests can include GTH/CURB through the optional with_hour_trading parameter; existing calls retain the server default.
 
