@@ -7,9 +7,9 @@ type: added
 ---
 ## 1.5.2 (2026-12-01)
 
-### New
+### New&#x20;
 
-- get_transactions (the symbol/conditional query overload) now accepts since_date / to_date (yyyyMMdd) date filtering parameters, appended at the end of the signature. start_time / end_time are now deprecated and will be removed in a future version; use since_date / to_date instead.
+- get_transactions (the symbol/conditional query overload) now accepts since_date / to_date (yyyyMMdd) date filtering parameters, appended at the end of the signature. start_time / end_time are now deprecated and will be removed in a future version; use since_date / to_date instead. [Python SDK Version Update](/changelog/python-sdk-version-update)
 
 ## 1.5.0 (2026-11-11)
 
