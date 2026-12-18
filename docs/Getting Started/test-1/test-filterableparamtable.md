@@ -5,7 +5,7 @@ hidden: false
 metadata:
   robots: index
 ---
-To take your data analysis, budget management, and optimization to the next level, consider expanding your integration with additional vertical parameters. However, be sure to check in with the CJ team first — they'll help confirm that the new parameters align with your current tracking setup and overall business objectives.
+To take your data analysis, budget management, and optimization to the next level, consider expanding your integration with additional vertical parameters. However, be sure to check in with the CJ team first — they'll help confirm that the new parameters align with your current tracking setup and overall business objectives.&#x20;
 
 # Vertical Parameter Use Cases
 
