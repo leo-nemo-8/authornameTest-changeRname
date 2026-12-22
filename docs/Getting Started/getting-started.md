@@ -1,6 +1,5 @@
 ---
 title: Welcome to LeoTest
-excerpt: (Test Guides merge) навпаки додав
 hidden: true
 ---
 <LandingPage />
