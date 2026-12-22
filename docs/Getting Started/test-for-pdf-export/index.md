@@ -1,7 +1,7 @@
 ---
 title: test for PDF export
 deprecated: false
-hidden: false
+hidden: true
 metadata:
   robots: index
 ---
