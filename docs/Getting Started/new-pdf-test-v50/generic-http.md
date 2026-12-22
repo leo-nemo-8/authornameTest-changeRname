@@ -2,7 +2,7 @@
 title: Generic HTTP
 excerpt: https://docs.clevertap.com/update/docs/generic-http-with-attachments
 deprecated: false
-hidden: false
+hidden: true
 metadata:
   robots: index
 ---

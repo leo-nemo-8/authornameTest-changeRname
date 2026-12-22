@@ -1,7 +1,7 @@
 ---
 title: 'Email Template Creator: Generate with AI'
 deprecated: false
-hidden: false
+hidden: true
 metadata:
   robots: index
 ---

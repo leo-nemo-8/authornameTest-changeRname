@@ -2,7 +2,7 @@
 title: 'WhatsApp Template Creator: Generate with AI'
 excerpt: https://docs.clevertap.com/update/docs/whatsapp-template-creator
 deprecated: false
-hidden: false
+hidden: true
 metadata:
   robots: index
 ---
