@@ -1,7 +1,7 @@
 ---
 title: Get Event Count
 deprecated: false
-hidden: false
+hidden: true
 metadata:
   robots: index
 ---

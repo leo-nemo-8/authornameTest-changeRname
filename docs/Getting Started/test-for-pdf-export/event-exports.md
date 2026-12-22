@@ -2,7 +2,7 @@
 title: event-exports
 excerpt: fdsl;fj;dsjfkldsjfklds
 deprecated: false
-hidden: false
+hidden: true
 metadata:
   robots: index
 ---

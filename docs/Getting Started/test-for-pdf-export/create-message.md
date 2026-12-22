@@ -1,7 +1,7 @@
 ---
 title: Create Message
 deprecated: false
-hidden: false
+hidden: true
 metadata:
   robots: index
 ---

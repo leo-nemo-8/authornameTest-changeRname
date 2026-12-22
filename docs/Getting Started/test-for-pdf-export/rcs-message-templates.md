@@ -1,7 +1,7 @@
 ---
 title: rcs-message-templates
 deprecated: false
-hidden: false
+hidden: true
 metadata:
   robots: index
 ---
