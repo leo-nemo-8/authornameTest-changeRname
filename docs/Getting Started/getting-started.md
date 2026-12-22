@@ -1,7 +1,7 @@
 ---
 title: Welcome to LeoTest
 excerpt: ff
-hidden: false
+hidden: true
 ---
 <LandingPage />
 
