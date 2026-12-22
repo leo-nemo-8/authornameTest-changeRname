@@ -1,7 +1,7 @@
 ---
 title: new PDF test v5.0
 deprecated: false
-hidden: true
+hidden: false
 metadata:
   robots: index
 ---
