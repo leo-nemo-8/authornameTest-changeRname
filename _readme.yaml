@@ -1,5 +1,4 @@
 navigation:
-  - kind: version
   - kind: home
     name: Home
     icon: far fa-house
@@ -14,7 +13,6 @@ navigation:
   - kind: reference
     directory: reference
     name: API Reference
-    hidden: true
     icon: far fa-code-simple
   - kind: changelog
     name: Changelog
@@ -26,11 +24,3 @@ navigation:
   - kind: custom_pages
     slug: test
     name: Test
-  - kind: group
-    name: фгеп
-    icon: far fa-car-burst
-    children:
-      - kind: custom_pages
-        slug: test-2
-        name: test 2
-        icon: far fa-almost-equal-to
